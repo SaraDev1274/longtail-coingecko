@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Token Due-Diligence Agent — Long Tail (CoinGecko × Solana)</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem auto;max-width:860px;padding:0 1rem;background:#0b1020;color:#e8ecf8} .card{background:#151b31;border:1px solid #2a3352;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0} .verdict{font-weight:700} a{color:#8ab4ff} code{word-break:break-all} .flag{color:#ffb3b3}.pos{color:#b3ffc7}</style></head>
+<body><h1>🔍 Token Due-Diligence Agent</h1>
+<p>Give it a Solana token address or ticker — it gathers price history, liquidity, holder concentration, mint/freeze authority and category peers from the <b>CoinGecko API</b> (Solana onchain endpoints) and writes a short, evidence-linked memo. Verdicts are the agent's own labels, not CoinGecko fields. Data: CoinGecko API.</p>
+<p>Run it yourself: <code>node main.ts &lt;solana-address-or-ticker&gt;</code> — sample memos below were generated live on 2026-12-09.</p>
+<div id="app"></div>
+<script src="data.js"></script><script>
+const f=v=>v==null?'n/a':(typeof v==='number'?v.toLocaleString('en-US',{maximumFractionDigits:4}):v);
+document.getElementById('app').innerHTML = window.MEMOS.map(m=>`<div class="card"><h2>${m.token.name} (${m.token.symbol}) — <span class="verdict">${m.verdict}</span></h2>
+<p><code>${m.token.address||''}</code></p><p>Price $${f(m.metrics.price_usd)} · MCap $${f(m.metrics.market_cap_usd)} · Liquidity $${f(m.metrics.total_reserve_in_usd)} · Top-10 holders ${f(m.metrics.top10_holder_pct)}% · GT Score ${f(m.metrics.gt_score)}/100 · 30d ${f(m.metrics.pool_30d_change_pct)}%</p>
+${m.risk_flags.map(x=>`<p class="flag">⚠️ ${x}</p>`).join('')}${m.positives.map(x=>`<p class="pos">✅ ${x}</p>`).join('')}
+<p>${m.sources.map(s=>`<a href="${s.url}">${s.label}</a>`).join(' · ')}</p></div>`).join('');
+</script></body></html>
