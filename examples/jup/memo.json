@@ -1,0 +1,52 @@
+{
+  "token": {
+    "name": "Jupiter",
+    "symbol": "JUP",
+    "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "coingecko_id": "jupiter-exchange-solana"
+  },
+  "verdict": "AVOID",
+  "risk_flags": [
+    "Holder concentration: top 10 hold 64.7% of supply."
+  ],
+  "positives": [
+    "Mint authority is off/null on CoinGecko token info.",
+    "Freeze authority is off/null on CoinGecko token info.",
+    "Deep onchain liquidity: $3,217,594 total reserve.",
+    "Strong GT Score: 89.6103896103896/100."
+  ],
+  "metrics": {
+    "price_usd": 0.1973169086,
+    "market_cap_usd": 654967670.068713,
+    "fdv_usd": 1353887083.39337,
+    "volume_24h_usd": 2544977.37224965,
+    "total_reserve_in_usd": 3217594.069906004,
+    "liquidity_to_fdv_pct": 0.23765601351638985,
+    "top10_holder_pct": 64.6952,
+    "gt_score": 89.6103896103896,
+    "pool_30d_change_pct": -21.971800220291435,
+    "top_pool": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+    "category": "Decentralized Exchange (DEX)",
+    "peers": []
+  },
+  "sources": [
+    {
+      "label": "CoinGecko /search",
+      "url": "https://www.coingecko.com/en/search?query=JUP"
+    },
+    {
+      "label": "Onchain token info (Solana)",
+      "url": "https://www.geckoterminal.com/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+    },
+    {
+      "label": "Pool OHLCV 30d (Solana)",
+      "url": "https://www.geckoterminal.com/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg"
+    },
+    {
+      "label": "CoinGecko coin page",
+      "url": "https://www.coingecko.com/en/coins/jupiter-exchange-solana"
+    }
+  ],
+  "generated_at": "2026-12-09T01:36:31.022Z",
+  "mode": "public (CoinGecko + GeckoTerminal)"
+}
