@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://api.coingecko.com/api/v3/search?query=JUP",
+    "status": 200,
+    "at": "2026-12-09T01:36:18.765Z"
+  },
+  {
+    "url": "https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana?localization=false&tickers=false&community_data=false&developer_data=false",
+    "status": 200,
+    "at": "2026-12-09T01:36:20.444Z"
+  },
+  {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/info",
+    "status": 200,
+    "at": "2026-12-09T01:36:20.950Z"
+  },
+  {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN?include=top_pools",
+    "status": 200,
+    "at": "2026-12-09T01:36:22.235Z"
+  },
+  {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg/ohlcv/day?aggregate=1&limit=30",
+    "status": 200,
+    "at": "2026-12-09T01:36:24.057Z"
+  },
+  {
+    "url": "https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana?localization=false&tickers=false&community_data=false&developer_data=false",
+    "status": 200,
+    "at": "2026-12-09T01:36:25.627Z"
+  },
+  {
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-exchange-dex-&order=market_cap_desc&per_page=5&page=1&price_change_percentage=24h,7d",
+    "status": 404,
+    "at": "2026-12-09T01:36:26.979Z"
+  }
+]
